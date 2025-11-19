@@ -1,0 +1,21 @@
+.join .container {
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.join .container h1 {
+  margin-bottom: 10px;
+}
+
+.join .container p {
+  width: 28%;
+  margin: 0 auto;
+  margin-bottom: 10px;
+}
+.join .container .btn button {
+  background-color: #ffd050;
+  color: black;
+  border: none;
+  padding: 10px 40px;
+}

@@ -1,0 +1,8 @@
+
+
+.Logotiv .container  {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px 0px;
+}

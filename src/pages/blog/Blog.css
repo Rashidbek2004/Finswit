@@ -1,0 +1,70 @@
+.blog {
+  background-color: #f4f0f8;
+}
+
+.blog .container .blogImage {
+  width: 50%;
+}
+
+.blog .container .blogImage img {
+  width: 100%;
+}
+
+.blog .container .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 10px;
+}
+.blog .container .blogInfo h4 {
+  color: #232536;
+  margin-bottom: 10px;
+}
+.blog .container .blogInfo h1 {
+  width: 75%;
+  color: #232536;
+  margin-bottom: 10px;
+}
+
+.blog .container .blogInfo span {
+  color: #4c4c4c;
+  margin-bottom: 10px;
+}
+
+.blog .container .blogInfo p {
+  width: 80%;
+  color: #4c4c4c;
+  margin-bottom: 10px;
+}
+
+.blog .container .blogInfo .blogBtn button {
+  padding: 10px 30px;
+  border: none;
+  background: #ffd050;
+}
+ .post .container .write h1 {
+  margin-bottom: 10px;
+}
+
+ .post .container .postCards {
+  padding: 20px 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+.post .container .postCards .postImage{
+    width: 50%;
+}
+
+ .post .container .postCards .postImage img{
+    width: 100%;
+}
+
+ .post .container .postCards .postWrite h2 {
+  width: 55%;
+  margin-bottom: 10px;
+}
+
+ .post .container .postCards .postWrite p{
+    width: 80%;
+}

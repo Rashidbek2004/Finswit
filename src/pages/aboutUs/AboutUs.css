@@ -1,0 +1,53 @@
+.AboutUs .container .aboutImage {
+  width: 60%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.AboutUs .container .aboutImage img {
+  width: 100%;
+}
+
+.AboutUs .lorems .container {
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.AboutUs .lorems .container h1 {
+  width: 80%;
+  margin-bottom: 10px;
+}
+.AboutUs .lorems .container p {
+  width: 70%;
+  margin-bottom: 10px;
+}
+
+.next .container .cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.next .container .cards .box {
+  width: 33%;
+  padding: 10px;
+  margin-bottom: 50px;
+}
+
+.next .container .cards .box .images{
+    width: 100%;
+}
+
+.next .container .cards .box .images img{
+    width: 100%;
+}
+
+.next .container .cards .box span {
+  margin-bottom: 10px;
+}
+
+.next .container .cards .box h4 {
+  margin-bottom: 10px;
+}
+

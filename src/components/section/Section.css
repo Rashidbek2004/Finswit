@@ -1,0 +1,58 @@
+.section .container .writes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0px;
+}
+
+.section .container .cards .card {
+  width: 50%;
+}
+.section .container .cards .card h4 {
+  margin-bottom: 10px;
+}
+.section .container .cards .card h2 {
+  width: 70%;
+  margin-bottom: 10px;
+}
+
+.section .container .cards .card p {
+  width: 80%;
+  margin-bottom: 10px;
+}
+
+.section .container .cards .card .btn button {
+  background-color: #FFD050;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 8px;
+  color: black;
+}
+
+
+.section .container .cards  {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.section .container .cards .rows{
+    width:40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.section .container .cards .rows .row {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+
+
+.section .container .cards .rows .row  h2{
+    width: 50%;
+     
+}
